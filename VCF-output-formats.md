@@ -1,6 +1,6 @@
 The four SV callers use different nomenclature for breakpoint notation.
 
-Nomenclature used for breakpoint orientation:
+Nomenclature used for breakpoint orientation (from Carl's slides):
 
 | Notation | Insertion/Deletion | Tandem duplication | Inversion |
 | :---: | :---: | :---: | :---: |

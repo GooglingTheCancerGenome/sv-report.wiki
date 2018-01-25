@@ -1,6 +1,6 @@
 The four SV callers use different nomenclature for breakpoint notation.
 
-Nomenclature used for breakpoint orientation (from Carl's slides):
+### Nomenclature used for breakpoint orientation (from Carl's slides):
 
 | Notation | Insertion/Deletion | Tandem duplication | Inversion |
 | :---: | :---: | :---: | :---: |
@@ -11,7 +11,7 @@ Nomenclature used for breakpoint orientation (from Carl's slides):
 
 Interchromosomal traslocations (TRA) can have all possible orientations
 
-Heterogeneity of SV callers: orientations
+### Heterogeneity of SV callers: orientations
 
 | Caller | VCF format | Insertion/Deletion | Tandem duplication | Inversion | Traslocation |
 | :---: | :---: | :---: | :---: | :---: | :---: |

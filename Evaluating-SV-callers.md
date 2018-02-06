@@ -10,4 +10,13 @@ To quantify the ability of each caller to detect SVs, we use multiple ground tru
 2. The COLO829 dataset of the Hartwig Medical Foundation
    - samples from [Craig et al., 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837349/)
 3. The OC26 dataset (Kloosterman group)
+
+### Genome in a Bottle: NA12878/NA24385 tumor-like mixture
+
+[Description](ftp://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/use_cases/mixtures/UMCUTRECHT_NA12878_NA24385_mixture_10052016/README-NA12878_NA24385_mixture.txt)
+
+[SV VCF and BED files](ftp://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/use_cases/mixtures/UMCUTRECHT_NA12878_NA24385_mixture_10052016/)
+
+Internal dataset for Tumor and Normal BAM files (17% clipped reads).
+
    

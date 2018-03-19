@@ -7,6 +7,7 @@ To quantify the ability of each caller to detect SVs, we use multiple ground tru
    - Deletion and insertion sets from the analysis with [svclassify](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-016-2366-2), source: svclassify [Supplemental Data](http://bit.ly/2E9uNUL):
      - Deletions: 'Personalis_1000_Genomes_deduplicated_deletions.bed'
      - Insertions: 'Spiral_Genetics_insertions.bed'
+   - Gold standard deletion and insertion set available as [Supplemental material](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3077050/bin/NIHMS254846-supplement-7.xls) of [Mills et al., 2011](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3077050/#SD6)
 2. The COLO829 dataset of the Hartwig Medical Foundation
    - samples from [Craig et al., 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837349/)
 3. The OC26 dataset (Kloosterman group)

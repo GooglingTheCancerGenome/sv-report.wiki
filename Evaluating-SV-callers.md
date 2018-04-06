@@ -20,4 +20,11 @@ To quantify the ability of each caller to detect SVs, we use multiple ground tru
 
 Internal dataset for Tumor and Normal BAM files (17% clipped reads).
 
+# VCF comparison
+
+## mergeVCF
+[mergeVCF](https://github.com/lsantuari/mergevcf) can be used to merge VCF files. The output is a VCF file interleaved with informations on records.
+
+## SURVIVOR merge
+[SURVIVOR](https://github.com/fritzsedlazeck/SURVIVOR) has a merge tool that can be used for merging VCF files  
    

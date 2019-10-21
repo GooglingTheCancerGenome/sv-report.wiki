@@ -24,6 +24,6 @@ BND: Breakend
 
 CT = Connection Type
 
-** INS called as DEL
+** INS called as DEL? (see [Lumpy issue](https://github.com/arq5x/lumpy-sv/issues/160))
 
 Information extracted from the VCF's ALT and INFO fields
